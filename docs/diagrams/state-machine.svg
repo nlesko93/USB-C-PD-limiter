@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <rect width="1200" height="520" fill="#ffffff"/>
+  <style>.title{font:700 28px sans-serif;fill:#12263a}.warning{font:16px sans-serif;fill:#b42318}.state{fill:#eef4ff;stroke:#275d8c;stroke-width:2}.fault{fill:#fff1f0;stroke:#b42318;stroke-width:2}.label{font:700 16px sans-serif;fill:#12263a}.small{font:13px sans-serif;fill:#475467}.arrow{stroke:#275d8c;stroke-width:2.5;fill:none;marker-end:url(#a)}.faultarrow{stroke:#b42318;stroke-width:2;fill:none;marker-end:url(#f)}</style>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#275d8c"/></marker><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#b42318"/></marker></defs>
+  <text x="35" y="42" class="title">Supervisor state machine — required behavior</text><text x="35" y="70" class="warning">PROTOTYPE CONCEPT — NOT FOR FABRICATION</text>
+  <rect x="35" y="120" width="150" height="65" rx="7" class="state"/><text x="60" y="150" class="label">OFF</text><text x="50" y="172" class="small">outputs discharged</text>
+  <rect x="220" y="120" width="180" height="65" rx="7" class="state"/><text x="240" y="150" class="label">INPUT_NEGOTIATE</text><text x="235" y="172" class="small">upstream PD sink</text>
+  <rect x="435" y="120" width="150" height="65" rx="7" class="state"/><text x="460" y="150" class="label">INPUT_READY</text><text x="450" y="172" class="small">budget validated</text>
+  <rect x="620" y="120" width="170" height="65" rx="7" class="state"/><text x="640" y="150" class="label">OUTPUT_SAFE_5V</text><text x="635" y="172" class="small">limited attach power</text>
+  <rect x="825" y="120" width="150" height="65" rx="7" class="state"/><text x="845" y="150" class="label">ADVERTISE</text><text x="840" y="172" class="small">limited fixed PDOs</text>
+  <rect x="1010" y="120" width="150" height="65" rx="7" class="state"/><text x="1030" y="150" class="label">CONTRACT</text><text x="1025" y="172" class="small">validate request</text>
+  <rect x="620" y="285" width="170" height="65" rx="7" class="state"/><text x="635" y="315" class="label">POWER_TRANSITION</text><text x="635" y="337" class="small">off · set · stable · on</text>
+  <rect x="825" y="285" width="150" height="65" rx="7" class="state"/><text x="865" y="315" class="label">RUN</text><text x="840" y="337" class="small">monitor V/I/temperature</text>
+  <rect x="1010" y="285" width="150" height="65" rx="7" class="fault"/><text x="1045" y="315" class="label">FAULT</text><text x="1025" y="337" class="small">latched hardware off</text>
+  <path d="M185 152 H220" class="arrow"/><path d="M400 152 H435" class="arrow"/><path d="M585 152 H620" class="arrow"/><path d="M790 152 H825" class="arrow"/><path d="M975 152 H1010" class="arrow"/><path d="M1085 185 V285" class="arrow"/><path d="M1010 317 H975" class="arrow"/><path d="M825 317 H790" class="arrow"/><path d="M705 285 V185" class="arrow"/>
+  <path d="M300 185 V410 H1085 V350" class="faultarrow"/><path d="M510 185 V440 H1085 V350" class="faultarrow"/><path d="M900 185 V470 H1085 V350" class="faultarrow"/><path d="M900 350 V470" class="faultarrow"/>
+  <text x="35" y="495" class="small">Any limit reduction below the active contract, input loss, overcurrent, overvoltage or overtemperature requires a controlled transition to FAULT/OFF.</text>
+</svg>

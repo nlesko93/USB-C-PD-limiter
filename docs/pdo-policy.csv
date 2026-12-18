@@ -1,0 +1,17 @@
+power_limit_w,profile_voltage_v,current_limit_a,profile_power_w,profile_status,note
+15,5,3.00,15.00,candidate,Current capped at 3 A
+15,9,1.65,14.85,candidate,Rounded down to 50 mA illustration
+15,15,1.00,15.00,candidate,Rounded down to 50 mA illustration
+15,20,0.75,15.00,bypass_unvalidated,20 V output requires separate validated bypass
+30,5,3.00,15.00,candidate,Requested 30 W is not reachable at 5 V with 3 A cap
+30,9,3.00,27.00,candidate,Requested 30 W is not reachable at 9 V with 3 A cap
+30,15,2.00,30.00,candidate,Rounded down to 50 mA illustration
+30,20,1.50,30.00,bypass_unvalidated,20 V output requires separate validated bypass
+45,5,3.00,15.00,candidate,Requested 45 W is not reachable at 5 V with 3 A cap
+45,9,3.00,27.00,candidate,Requested 45 W is not reachable at 9 V with 3 A cap
+45,15,3.00,45.00,candidate,Current capped at 3 A
+45,20,2.25,45.00,bypass_unvalidated,20 V output requires separate validated bypass
+50,5,3.00,15.00,candidate,Requested 50 W is not reachable at 5 V with 3 A cap
+50,9,3.00,27.00,candidate,Requested 50 W is not reachable at 9 V with 3 A cap
+50,15,3.00,45.00,candidate,Requested 50 W is not reachable at 15 V with 3 A cap
+50,20,2.50,50.00,bypass_unvalidated,20 V output requires separate validated bypass
