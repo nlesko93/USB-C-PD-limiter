@@ -1,0 +1,6 @@
+output_power_w,assumed_efficiency,auxiliary_power_w,calculated_input_power_w,input_current_at_20v_a,status
+15,0.88,2,19.05,0.95,illustrative_not_measured
+30,0.88,2,36.09,1.80,illustrative_not_measured
+45,0.88,2,53.14,2.66,first_prototype_target
+50,0.88,2,58.82,2.94,planning_ceiling_not_guaranteed
+60,0.88,2,70.18,3.51,not_feasible_from_60w_input

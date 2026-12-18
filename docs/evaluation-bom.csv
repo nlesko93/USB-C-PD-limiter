@@ -1,0 +1,15 @@
+id,quantity,item,purpose,unit_price,currency,price_basis,purchase_url,status,notes
+E01,1,NUCLEO-G071RB,STM32G071 development board,20.21,USD,Direct page snapshot 2026-12-18,https://www.digikey.com/en/products/detail/stmicroelectronics/NUCLEO-G071RB/9739925,optional,Stock snapshot 942
+E02,1,X-NUCLEO-SNK1M1,STUSB4500 sink evaluation,28.58,USD,Direct page snapshot 2026-12-18,https://www.digikey.com/en/products/detail/stmicroelectronics/X-NUCLEO-SNK1M1/13971814,optional,Stock snapshot 72; not an inline limiter
+E03,1,X-NUCLEO-SRC1M1,Source expansion for UCPD/TCPP02,27.05,USD,Search snippet 2026-12-18,https://estore.st.com/en/products/ecosystems/stm32-open-development-environment/stm32-nucleo-expansion-boards/stm32-ode-power-drive-hw/x-nucleo-src1m1.html,optional,Availability notice observed; verify
+E04,1,STEVAL-2STPD01,Dual-source STPD01 reference kit,158.61,USD,Unverified search snippet 2026-12-18,https://estore.st.com/en/products/evaluation-tools/solution-evaluation-tools/psu-and-converter-solution-eval-boards/dc-dc-converter/steval-2stpd01.html,optional,Snippet contained 158.61|2u; includes NUCLEO-G071RB; verify quantity and price
+E05,1,STLINK-V3SET,SWD programming and debugging,43.66,USD,Search snippet 2026-12-18,https://www.digikey.com/en/products/detail/stmicroelectronics/STLINK-V3SET/9636028,optional,Another listing showed 36.23 USD; verify exact kit
+E06,1,INA226EVM,Bench voltage and current measurement,70.60,USD,Search snippet 2026-12-18,https://www.digikey.com/en/products/detail/texas-instruments/INA226EVM/2749419,optional,Verify exact EVM listing
+E07,1,MIKROE-4328 USB-C Sink Click,Alternative STUSB4500 module,14.00,USD,Direct page snapshot 2026-12-18,https://www.mikroe.com/usb-c-sink-click,optional,Manufacturer page says no longer in stock; page listed DigiKey 26 at 14.00 USD; verify
+E08,1,MIKROE-5451 Buck 19 Click,Alternative STPD01 module,29.00,USD,Direct page snapshot 2026-12-18,https://www.mikroe.com/buck-19-click,optional,Manufacturer page says no longer in stock; page listed TME 28.62 USD and 0 stock; verify
+E09,1,60 W USB-C test cable,Laboratory connection,8.98,USD,Search snippet 2026-12-18,https://www.mouser.com/en/c/wire-cable/cable-assemblies/usb-cables-ieee-1394-cables/?connector+end+a=USB+Type+C,optional,Verify 5 A e-marker for currents above 3 A
+E10,1,EC11 encoder and SSD1306 OLED,UI feasibility,TBD,TBD,Exact modules not selected,https://www.tme.eu/en/katalog/encoders_113519/,unresolved,See custom candidate BOM for observed indicative prices
+E11,1,Current-limited DC supply,Safe bench testing,TBD,TBD,Not researched,TBD,required_before_power_test,Exact model and price TBD
+E12,1,Electronic load,Controlled output testing,TBD,TBD,Not researched,TBD,required_before_power_test,Exact model and price TBD
+E13,1,USB-C PD analyzer,CC and VBUS protocol verification,TBD,TBD,Not researched,TBD,required_before_pd_test,Exact model and price TBD
+E14,1,Oscilloscope and suitable probes,Power-transition verification,TBD,TBD,Not researched,TBD,required_before_power_test,Exact model probes and price TBD
